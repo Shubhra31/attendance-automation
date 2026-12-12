@@ -1,0 +1,69 @@
+
+[
+  {
+    "employee_id": "EMP101",
+    "employee_name": "Ravi",
+    "date": "2026-12-07",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP101",
+    "employee_name": "Ravi",
+    "date": "2026-12-08",
+    "status": "Absent"
+  },
+  {
+    "employee_id": "EMP101",
+    "employee_name": "Ravi",
+    "date": "2026-12-09",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP102",
+    "employee_name": "Priya",
+    "date": "2026-12-07",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP102",
+    "employee_name": "Priya",
+    "date": "2026-12-08",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP102",
+    "employee_name": "Priya",
+    "date": "2026-12-09",
+    "status": "Absent"
+  },
+  {
+    "employee_id": "EMP103",
+    "employee_name": "Kiran",
+    "date": "2026-12-07",
+    "status": "Absent"
+  },
+  {
+    "employee_id": "EMP103",
+    "employee_name": "Kiran",
+    "date": "2026-12-08",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP103",
+    "employee_name": "Kiran",
+    "date": "2026-12-09",
+    "status": "Present"
+  },
+  {
+    "employee_id": "EMP104",
+    "employee_name": "Anu",
+    "date": "2026-12-10",
+    "status": "Holiday123"
+  },
+  {
+    "employee_id": "EMP101",
+    "employee_name": "Ravi",
+    "date": "2026-12-07",
+    "status": "Present"
+  }
+]
